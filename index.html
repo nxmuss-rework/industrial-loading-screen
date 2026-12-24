@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101214">
+  <title>Server Loading</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <main class="screen">
+    <section class="left-panel">
+      <div class="topline">
+        <span class="status-light"></span>
+        <span class="eyebrow">CONNECTION SYSTEM</span>
+        <span class="topline-code">SYS.01 / GMod</span>
+      </div>
+
+      <header class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="mark-bar"></span><span class="mark-bar"></span><span class="mark-bar"></span>
+        </div>
+        <div>
+          <p class="brand-kicker">WELCOME TO</p>
+          <h1 id="server-name">MY GARRY'S MOD SERVER</h1>
+        </div>
+      </header>
+
+      <div class="separator"><span></span><span></span><span></span></div>
+
+      <div class="section-label"><span>01</span> SERVER INFORMATION</div>
+      <div class="server-data">
+        <div class="data-row">
+          <span class="data-label">MAP LOCATION</span>
+          <strong id="map-name">gm_russianroad_sunset</strong>
+        </div>
+        <div class="data-row">
+          <span class="data-label">GAME MODE</span>
+          <strong id="game-mode">Sandbox</strong>
+        </div>
+        <div class="data-row">
+          <span class="data-label">PLAYER LIMIT</span>
+          <strong id="player-limit">—</strong>
+        </div>
+      </div>
+
+      <div class="section-label loading-heading"><span>02</span> CONNECTION PROGRESS</div>
+      <div class="loading-card">
+        <div class="loading-top">
+          <span class="loading-state"><i class="state-dot"></i><span id="loading-status">INITIALIZING CONNECTION</span></span>
+          <span id="progress-number" class="progress-number">WAITING</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+          <div class="progress-glow"></div>
+        </div>
+        <div class="loading-bottom">
+          <span id="file-name">Establishing secure connection...</span>
+          <span id="file-count">FILES: — / —</span>
+        </div>
+      </div>
+
+      <div class="tip-box">
+        <span class="tip-icon">!</span>
+        <div>
+          <span class="tip-title">FIELD NOTE</span>
+          <p id="tip-text">Добро пожаловать. Подготовка игрового мира может занять некоторое время.</p>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span>INDUSTRIAL INTERFACE <b>v1.0</b></span>
+        <span class="footer-right">PLEASE STAND BY <span class="blink">_</span></span>
+      </footer>
+    </section>
+
+    <aside class="right-space" aria-label="Decorative industrial background">
+      <div class="right-overlay"></div>
+      <div class="coordinates">
+        <span>SECTOR 07</span>
+        <span>51° 30' 26.4" N</span>
+        <span>00° 07' 39.0" W</span>
+      </div>
+      <div class="vertical-label">AUTHORIZED ACCESS ONLY</div>
+      <div class="warning-stamp"><span>CAUTION</span><b>⚠</b><span>LOADING ZONE</span></div>
+      <div class="right-caption">
+        <span class="caption-line"></span>
+        <span>ENVIRONMENT<br>LOADING IN PROGRESS</span>
+      </div>
+    </aside>
+  </main>
+
+  <button id="music-toggle" class="music-toggle" type="button" aria-pressed="false">
+    <span class="music-symbol">♫</span>
+    <span id="music-label">MUSIC: OFF</span>
+    <span class="music-indicator"></span>
+  </button>
+  <audio id="background-music" src="assets/ambient.mp3" preload="none" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
